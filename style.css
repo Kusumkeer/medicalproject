@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#eef9f8,#dff2ef,#c9e7e4);
+}
+
+.container{
+    background:#5A9E99;
+}
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+
+    background-image: url("medical.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Prediction Result</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#92c3bb;
+}
+
+.container{
+    width:450px;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 15px gray;
+}
+
+h1{
+    color:#00695C;
+}
+
+h2{
+    color:#342fd3;
+}
+
+a{
+    text-decoration:none;
+    background:#00796B;
+    color:black;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prediction Result</h1>
+
+<h2>{{ prediction }}</h2>
+<h2>Disease: {{ disease }}</h2>
+
+<h3>Recommended Doctor</h3>
+
+<h2>Recommended Doctors</h2>
+
+<p><b>Doctor:</b> Dr. Amit Sharma</p>
+<p><b>Department:</b> Cardiology</p>
+<p><b>Timing:</b> 9:00 AM - 1:00 PM</p>
+<p><b>Contact:</b> +91 8565375868</p>
+
+<br><br>
+
+<a href="/">Predict Again</a>
+
+</div>
+
+</body>
+</html>
